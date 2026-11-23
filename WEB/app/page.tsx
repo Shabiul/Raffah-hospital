@@ -118,7 +118,7 @@ const steps = [
 ];
 
 const ages = [
-  { name: "Children", note: "Child dentistry and check-ups" },
+  { name: "Toddlers", note: "First visits, fluoride and gentle habit advice" },
   { name: "Teenagers", note: "Orthodontics and aligners" },
   { name: "Adults", note: "Root canals, crowns, wisdom teeth" },
   { name: "Seniors", note: "Dentures, bridges, gum care" },
